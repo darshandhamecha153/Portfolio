@@ -1,7 +1,7 @@
 import React from 'react';
 import '../styles/home.css';
 import AcademicBar from './AcademicBar';
-import introImage from '../assets/introImage.png';
+import introImage from '../assets/Introimage.jpg';
 import Skills from './Skills';
 import Projects from './Projects';
 import Contact from './Contact';

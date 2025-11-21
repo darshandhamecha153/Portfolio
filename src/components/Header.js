@@ -1,9 +1,9 @@
+import { faBars, faClose, } from '@fortawesome/free-solid-svg-icons';
+ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { useState, useEffect } from 'react'; 
+import resume from '../assets/Darshan.pdf';
 import { Link } from 'react-router-dom'; 
 import '../styles/header.css'; 
-import resume from '../assets/Darshan.pdf';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faBars, faClose, } from '@fortawesome/free-solid-svg-icons';
 
 const Header = () => {
  const [scrolling, setScrolling] = useState(false);
